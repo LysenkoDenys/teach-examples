@@ -5360,6 +5360,97 @@ const dbEn = [
       'The HSL color model is particularly useful when you need to create color schemes and adjust shades or tints easily.',
     association: 'тінь тіні',
   },
+  {
+    id: 773,
+    en: 'dim',
+    ua: 'тьмяний',
+    context: 'The content behind a modal is usually dimmed.',
+    association: 'димний блюр',
+  },
+  {
+    id: 774,
+    en: 'equilibrium',
+    ua: 'рівновага',
+    context: 'Yoga helps me maintain my mental equilibrium.',
+    association: 'еквілібрістіка - балансування на канаті',
+  },
+  {
+    id: 775,
+    en: 'pertaining',
+    ua: 'що стосується, підходить',
+    context:
+      'The dimensions for this box will stay the same regardless of changes pertaining to the screen size.',
+    association:
+      'перегортання екрану все одно не впливає на те, що картинка підходить до нього',
+  },
+  {
+    id: 776,
+    en: 'seamlessly',
+    ua: 'бездоганно, безшовно',
+    context:
+      'when you want elements to scale proportionally to their containers or when you need layouts that adapt seamlessly to different screen sizes.',
+    association: 'без швів',
+  },
+  {
+    id: 777,
+    en: 'boundary',
+    ua: 'межа',
+    context: 'The border is  the visual boundary of the element.',
+    association: 'бондарь обмежує розмір діжки клепкою',
+  },
+  {
+    id: 778,
+    en: 'glyph',
+    ua: 'гліф (візуальний стиль літер)',
+    context:
+      'In typography, a glyph is the specific visual shape or representation of a character.',
+    association: 'глист який в`ється',
+  },
+  {
+    id: 779,
+    en: 'dense',
+    ua: 'щільний',
+    context: 'It affects how dense and open the text will be.',
+    association:
+      'на жіночіх колготках використовується DEN і номер, який відповідає щільності',
+  },
+  {
+    id: 780,
+    en: 'vibrant',
+    ua: 'яскравий',
+    context: 'use different bright colors to make the page more vibrant.',
+    association: 'вібрує кольорами',
+  },
+  {
+    id: 781,
+    en: 'accommodate',
+    ua: 'розмістити',
+    context:
+      'Media breakpoints are specific points in a website`s design where the layout and content adjust to accommodate different screen sizes.',
+    association: 'розміщення комоду в кімнаті',
+  },
+  {
+    id: 782,
+    en: 'opt',
+    ua: 'робити вибір',
+    context:
+      'you might opt to write out each individual value instead of using the repeat()',
+    association: 'вибір оптимльлного рішення',
+  },
+  {
+    id: 783,
+    en: 'remedy',
+    ua: 'виправляти, виліковувати, засіб',
+    context: 'Set the order of the poisons to remedy this.',
+    association: 'перезастосувати медицину',
+  },
+  {
+    id: 784,
+    en: 'quirk',
+    ua: 'примха',
+    context: 'there`s a well-known quirk in JavaScript when it comes to null.',
+    association: 'примхливий циркач',
+  },
 ];
 
 export default dbEn;
