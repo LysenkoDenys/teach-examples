@@ -5451,6 +5451,58 @@ const dbEn = [
     context: 'there`s a well-known quirk in JavaScript when it comes to null.',
     association: 'примхливий циркач',
   },
+  {
+    id: 785,
+    en: 'contiguous',
+    ua: 'суміжний, сусідній',
+    context:
+      'Arrays are contiguous in memory, which means that all elements are stored in a single, continuous block of memory locations.',
+    association: 'гусь пасеться на прилеглій теритроії фабрики конті',
+  },
+  {
+    id: 786,
+    en: 'pantry',
+    ua: 'комора, буфетна',
+    context: 'You will simulate receiving a shipment of pantry items.',
+    association: 'пан тримає там їжу',
+  },
+  {
+    id: 787,
+    en: 'restock',
+    ua: 'поповнювач, поповнити запаси',
+    context: 'Build a Smart Pantry Restocker',
+    association: 'пере-запас',
+  },
+  {
+    id: 788,
+    en: 'malicious',
+    ua: 'зловмисний',
+    context: 'user might insert malicious content into your website',
+    association: 'малежек - зловмисно спває погані пісні',
+  },
+  {
+    id: 789,
+    en: 'thumbnail',
+    ua: 'мініатюра',
+    context:
+      'use setAttribute() to update the src attribute of an image element when a user interacts with a thumbnail.',
+    association: 'на тумбі на цвяху - висить мініатюра портрету жінки',
+  },
+  {
+    id: 790,
+    en: 'ledger',
+    ua: 'головна книга, гросбух',
+    context: 'Build a Device Loan Ledger',
+    association: 'хіт леджер вів бухгалтерську книгу',
+  },
+  {
+    id: 791,
+    en: 'tradeoff',
+    ua: 'компроміс',
+    context:
+      'You should always consider the tradeoff between the simplicity of static arrays and the flexibility of dynamic arrays',
+    association: 'поза угодою, поступки',
+  },
 ];
 
 export default dbEn;
